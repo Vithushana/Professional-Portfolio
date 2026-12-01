@@ -1,6 +1,7 @@
 import Container from "../ui/Container";
 import { portfolio } from "../data/portfolio";
-import { Github, Linkedin, Mail, Heart } from "lucide-react";
+import { Mail, Heart } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 
 const footerNav = [
   ["Experience", "#experience"],
@@ -39,7 +40,7 @@ export default function Footer() {
                 target="_blank" 
                 rel="noopener noreferrer"
               >
-                <Github className="h-5 w-5" />
+                <FaGithub className="h-5 w-5" />
                 <span className="hidden sm:inline">GitHub</span>
               </a>
               <a 
@@ -48,7 +49,7 @@ export default function Footer() {
                 target="_blank" 
                 rel="noopener noreferrer"
               >
-                <Linkedin className="h-5 w-5" />
+                <FaLinkedin className="h-5 w-5" />
                 <span className="hidden sm:inline">LinkedIn</span>
               </a>
               <a 

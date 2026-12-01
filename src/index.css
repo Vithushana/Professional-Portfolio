@@ -36,7 +36,7 @@ section {
 }
 
 /* Keep icons at their set size when they sit next to wrapping text */
-.lucide {
+svg {
   flex-shrink: 0;
 }
 

@@ -1,7 +1,8 @@
 import Container from "../../components/ui/Container";
 import SectionTitle from "../../components/ui/SectionTitle";
 import { portfolio } from "../data/portfolio";
-import { ExternalLink, Github, Rocket } from "lucide-react";
+import { ExternalLink, Rocket } from "lucide-react";
+import { FaGithub } from "react-icons/fa6";
 
 export default function Projects() {
   return (
@@ -44,7 +45,7 @@ export default function Projects() {
                     )}
                     {project.repo && (
                       <a className="flex items-center gap-1.5 text-gray-700 hover:text-gray-900 hover:underline" href={project.repo} target="_blank" rel="noopener noreferrer">
-                        <Github className="h-4 w-4" /> View Code
+                        <FaGithub className="h-4 w-4" /> View Code
                       </a>
                     )}
                   </div>
@@ -72,7 +73,7 @@ export default function Projects() {
                 )}
                 {project.repo && (
                   <a className="mt-auto pt-4 inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 hover:underline" href={project.repo} target="_blank" rel="noopener noreferrer">
-                    <Github className="h-4 w-4" /> View Code
+                    <FaGithub className="h-4 w-4" /> View Code
                   </a>
                 )}
               </article>

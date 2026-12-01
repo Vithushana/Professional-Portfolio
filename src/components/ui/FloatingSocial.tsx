@@ -1,4 +1,5 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { portfolio } from "../data/portfolio";
 
 export default function FloatingSocial() {
@@ -11,16 +12,16 @@ export default function FloatingSocial() {
         className="group flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-gray-800 to-gray-900 text-white shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-200"
         title="GitHub"
       >
-        <Github className="h-5 w-5" />
+        <FaGithub className="h-5 w-5" />
       </a>
       <a
         href={portfolio.links.linkedin}
         target="_blank"
         rel="noopener noreferrer"
-        className="group flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-700 text-white shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-200"
+        className="group flex h-12 w-12 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-200"
         title="LinkedIn"
       >
-        <Linkedin className="h-5 w-5" />
+        <FaLinkedinIn className="h-5 w-5" />
       </a>
       <a
         href={`mailto:${portfolio.links.email}`}

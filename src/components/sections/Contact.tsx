@@ -1,7 +1,8 @@
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import { portfolio } from "../data/portfolio";
-import { Mail, Phone, Github, Linkedin, Send, MessageCircle, MapPin } from "lucide-react";
+import { Mail, Phone, Send, MessageCircle, MapPin } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 
 export default function Contact() {
   return (
@@ -75,7 +76,7 @@ export default function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Linkedin className="h-5 w-5" />
+                <FaLinkedin className="h-5 w-5" />
                 LinkedIn
               </a>
               <a
@@ -84,7 +85,7 @@ export default function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Github className="h-5 w-5" />
+                <FaGithub className="h-5 w-5" />
                 GitHub
               </a>
             </div>
