@@ -21,7 +21,7 @@ export default function App() {
       <ScrollToTop />
       <div className="relative z-10">
         <Navbar />
-        <main className="pt-16 md:pt-20">
+        <main>
           <Hero />
           <About />
           <Experience />

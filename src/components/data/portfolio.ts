@@ -1,7 +1,7 @@
 export const portfolio = {
   name: "Vithushana Nirmaleswaran",
   role: "Software Engineer | Full-Stack Developer | Artificial Intelligence & Machine Learning",
-  location: "Ang Mo Kio, Singapore",
+  locations: ["Ang Mo Kio, Singapore", "Sri Lanka"],
   phone: "+65 8308 7610",
   profileImage: import.meta.env.BASE_URL + "profile.jpg",
   summary:

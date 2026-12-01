@@ -14,7 +14,7 @@ export default function Certifications() {
         <div className="grid gap-6 md:grid-cols-2">
           {categories.map((category) => (
             <div key={category} className="rounded-2xl border border-indigo-200 bg-white/80 p-7 shadow-lg">
-              <div className="mb-5 flex items-center gap-3">
+              <div className="mb-5 flex items-start gap-3">
                 <Award className="h-7 w-7 text-indigo-600" />
                 <h3 className="text-xl font-bold text-gray-900">{category}</h3>
               </div>

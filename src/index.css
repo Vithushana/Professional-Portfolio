@@ -35,6 +35,11 @@ section {
   }
 }
 
+/* Keep icons at their set size when they sit next to wrapping text */
+.lucide {
+  flex-shrink: 0;
+}
+
 /* Custom Animations */
 @keyframes fadeIn {
   from {

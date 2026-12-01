@@ -12,7 +12,7 @@ const footerNav = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-indigo-100 bg-gradient-to-br from-slate-50/50 via-indigo-50/30 to-purple-50/30 py-12">
+    <footer className="border-t border-indigo-100 bg-gradient-to-br from-slate-50/50 via-indigo-50/30 to-purple-50/30 pt-12 pb-24 min-[1360px]:pb-12">
       <Container>
         <div className="flex flex-col gap-6">
           <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-gray-600" aria-label="Footer navigation">
@@ -23,7 +23,7 @@ export default function Footer() {
 
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="text-gray-600 font-medium flex items-center gap-2 text-base">
+              <p className="text-gray-600 font-medium flex flex-wrap items-center gap-x-2 text-base">
                 © {new Date().getFullYear()} {portfolio.name}. 
                 <span className="flex items-center gap-1 text-base">
                   Made with <Heart className="h-5 w-5 text-red-500 fill-red-500" /> and code
@@ -55,7 +55,7 @@ export default function Footer() {
                 className="group flex items-center gap-2 rounded-lg border border-gray-200 bg-white/80 px-5 py-2.5 text-base font-medium text-gray-700 hover:border-indigo-500 hover:text-indigo-600 hover:bg-indigo-50 transition-all" 
                 href={`mailto:${portfolio.links.email}`}
               >
-                <Mail className="h-4 w-4" />
+                <Mail className="h-5 w-5" />
                 <span className="hidden sm:inline">Email</span>
               </a>
             </div>

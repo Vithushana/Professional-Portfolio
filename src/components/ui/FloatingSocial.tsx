@@ -3,7 +3,7 @@ import { portfolio } from "../data/portfolio";
 
 export default function FloatingSocial() {
   return (
-    <div className="fixed right-6 bottom-6 z-40 flex flex-col gap-3">
+    <div className="fixed right-6 bottom-6 z-40 hidden flex-col gap-3 min-[1360px]:flex">
       <a
         href={portfolio.links.github}
         target="_blank"

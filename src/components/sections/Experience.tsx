@@ -16,11 +16,11 @@ export default function Experience() {
               className="opacity-0-initial animate-fadeIn rounded-2xl border border-indigo-200 bg-white/80 p-7 shadow-lg hover:shadow-xl transition-all duration-300"
               style={{ animationDelay: `${index * 0.2}s` }}
             >
-              <div className="flex items-start gap-4">
+              <div className="flex flex-col items-start gap-4 sm:flex-row">
                 <div className="flex-shrink-0 rounded-full bg-gradient-to-br from-indigo-500 to-purple-500 p-3.5 text-white">
                   <Briefcase className="h-7 w-7" />
                 </div>
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <h3 className="text-2xl font-bold text-gray-900">{exp.title}</h3>
                   <p className="text-xl font-semibold text-indigo-600">{exp.company}</p>
                   <p className="mt-1 text-base text-gray-600">{exp.location}</p>

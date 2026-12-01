@@ -16,11 +16,11 @@ export default function Education() {
               className="opacity-0-initial animate-fadeIn rounded-2xl border border-indigo-200 bg-white/80 p-7 shadow-lg"
               style={{ animationDelay: `${index * 0.15}s` }}
             >
-              <div className="flex items-start gap-4">
+              <div className="flex flex-col items-start gap-4 sm:flex-row">
                 <div className="flex-shrink-0 rounded-full bg-gradient-to-br from-indigo-500 to-purple-500 p-3.5 text-white">
                   <GraduationCap className="h-7 w-7" />
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <h3 className="text-xl font-bold text-gray-900">{item.degree}</h3>
                   <p className="mt-1 text-lg font-semibold text-indigo-600">{item.institution}</p>
                   <p className="mt-1 text-base text-gray-600">{item.department}</p>

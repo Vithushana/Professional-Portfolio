@@ -4,27 +4,31 @@ import { MapPin, Code, Mail, Github, Linkedin, FileText, ExternalLink } from "lu
 
 export default function Hero() {
   return (
-    <section id="home" className="py-16 md:py-24 bg-gradient-to-br from-slate-50 via-blue-50/40 to-indigo-50">
+    <section id="home" className="overflow-x-clip py-12 md:py-16 bg-gradient-to-br from-slate-50 via-blue-50/40 to-indigo-50">
       <Container>
-        <div className="grid gap-12 md:grid-cols-2 md:items-center">
-          <div className="opacity-0-initial animate-slideInLeft space-y-6">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/80 px-5 py-2.5 shadow-md border border-indigo-100">
-              <MapPin className="h-5 w-5 text-indigo-600" />
-              <span className="text-base font-medium text-gray-700">{portfolio.location}</span>
+        <div className="grid gap-12 lg:grid-cols-[3fr_2fr] lg:items-center">
+          <div className="opacity-0-initial animate-slideInLeft min-w-0 space-y-6">
+            <div className="flex flex-wrap gap-3">
+              {portfolio.locations.map((location) => (
+                <div key={location} className="inline-flex items-center gap-2 rounded-full bg-white/80 px-5 py-2.5 shadow-md border border-indigo-100">
+                  <MapPin className="h-5 w-5 text-indigo-600" />
+                  <span className="text-base font-medium text-gray-700">{location}</span>
+                </div>
+              ))}
             </div>
             
-            <h1 className="text-5xl font-bold tracking-tight md:text-6xl lg:text-7xl">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl xl:text-7xl">
               <span className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
                 {portfolio.name}
               </span>
             </h1>
             
-            <div className="flex items-center gap-2 text-xl font-medium text-gray-700">
-              <Code className="h-6 w-6 flex-shrink-0 text-indigo-600" />
+            <div className="flex items-start gap-2 text-lg md:text-xl font-medium text-gray-700">
+              <Code className="mt-0.5 h-6 w-6 text-indigo-600" />
               <p>{portfolio.role}</p>
             </div>
             
-            <p className="text-gray-600 leading-relaxed text-xl">{portfolio.summary}</p>
+            <p className="text-gray-600 leading-relaxed text-lg">{portfolio.summary}</p>
 
             {/* Quick Stats */}
             <div className="grid grid-cols-2 gap-4 pt-4">
@@ -40,10 +44,10 @@ export default function Hero() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap">
               <a
                 href="#projects"
-                className="group inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 px-7 py-3.5 text-base font-semibold text-white shadow-lg hover:shadow-xl hover:scale-105 transform transition-all duration-200"
+                className="group inline-flex items-center justify-center gap-2 rounded-lg border-2 border-transparent bg-gradient-to-r bg-origin-border from-indigo-600 to-purple-600 px-5 py-3 text-base font-semibold text-white shadow-lg hover:shadow-xl hover:scale-105 transform transition-all duration-200"
               >
                 View Projects
                 <ExternalLink className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -51,14 +55,14 @@ export default function Hero() {
               <a
                 href={portfolio.links.resume}
                 download="Vithushana_Resume.pdf"
-                className="inline-flex items-center gap-2 rounded-lg border-2 border-indigo-600 bg-white/80 px-7 py-3.5 text-base font-semibold text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-indigo-600 bg-white/80 px-5 py-3 text-base font-semibold text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all duration-200"
               >
                 <FileText className="h-5 w-5" />
                 Download CV
               </a>
               <a
                 href={`mailto:${portfolio.links.email}`}
-                className="inline-flex items-center gap-2 rounded-lg border-2 border-indigo-300 bg-white/80 px-7 py-3.5 text-base font-semibold text-indigo-600 hover:bg-indigo-50 transition-all duration-200"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-indigo-300 bg-white/80 px-5 py-3 text-base font-semibold text-indigo-600 hover:bg-indigo-50 transition-all duration-200"
               >
                 <Mail className="h-5 w-5" />
                 Contact Me
@@ -66,7 +70,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="flex flex-col gap-6 opacity-0-initial animate-slideInRight">
+          <div className="flex min-w-0 flex-col gap-8 opacity-0-initial animate-slideInRight">
             <div className="flex justify-center animate-float">
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-r from-indigo-400 to-purple-400 rounded-full blur-2xl opacity-50"></div>

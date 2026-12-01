@@ -13,13 +13,13 @@ export default function Projects() {
           {portfolio.projects.map((project, index) => (
             <article
               key={project.title}
-              className="group relative overflow-hidden rounded-2xl border border-indigo-100 bg-white/80 p-7 shadow-lg card-hover opacity-0-initial animate-fadeIn"
+              className="group relative flex flex-col overflow-hidden md:last:odd:col-span-2 rounded-2xl border border-indigo-100 bg-white/80 p-7 shadow-lg card-hover opacity-0-initial animate-fadeIn"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="absolute top-0 right-0 -mr-16 -mt-16 h-32 w-32 rounded-bl-full bg-gradient-to-br from-indigo-100 to-purple-100 opacity-50"></div>
-              <div className="relative">
-                <h3 className="flex items-center gap-2 text-2xl font-bold text-gray-900 group-hover:text-indigo-600 transition-colors">
-                  <Rocket className="h-6 w-6 text-indigo-600" />
+              <div className="relative flex flex-1 flex-col">
+                <h3 className="flex items-start gap-2 text-xl md:text-2xl font-bold text-gray-900 group-hover:text-indigo-600 transition-colors">
+                  <Rocket className="mt-0.5 md:mt-1 h-6 w-6 text-indigo-600" />
                   {project.title}
                 </h3>
                 {project.date && <p className="mt-2 text-sm font-semibold text-indigo-600">{project.date}</p>}
@@ -36,7 +36,7 @@ export default function Projects() {
                 )}
 
                 {(project.live || project.repo) && (
-                  <div className="flex gap-3 border-t border-gray-100 pt-4 text-base font-medium">
+                  <div className="mt-auto flex gap-3 border-t border-gray-100 pt-4 text-base font-medium">
                     {project.live && (
                       <a className="flex items-center gap-2 text-indigo-600 hover:text-indigo-700 hover:underline" href={project.live} target="_blank" rel="noopener noreferrer">
                         <ExternalLink className="h-5 w-5" /> Live Demo
@@ -58,7 +58,7 @@ export default function Projects() {
           <h3 className="mb-5 text-2xl font-bold text-gray-900">Additional Projects</h3>
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {portfolio.additionalProjects.map((project) => (
-              <article key={project.title} className="rounded-2xl border border-indigo-100 bg-white/70 p-6 shadow-md">
+              <article key={project.title} className="flex flex-col items-start rounded-2xl border border-indigo-100 bg-white/70 p-6 shadow-md">
                 <h4 className="text-lg font-bold text-gray-900">{project.title}</h4>
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">{project.desc}</p>
                 {project.tech.length > 0 && (
@@ -71,7 +71,7 @@ export default function Projects() {
                   </div>
                 )}
                 {project.repo && (
-                  <a className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 hover:underline" href={project.repo} target="_blank" rel="noopener noreferrer">
+                  <a className="mt-auto pt-4 inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 hover:underline" href={project.repo} target="_blank" rel="noopener noreferrer">
                     <Github className="h-4 w-4" /> View Code
                   </a>
                 )}
