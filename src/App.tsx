@@ -5,6 +5,9 @@ import About from "./components/sections/About";
 import Experience from "./components/sections/Experience";
 import Skills from "./components/sections/Skills";
 import Projects from "./components/sections/Projects";
+import Education from "./components/sections/Education";
+import Publications from "./components/sections/Publications";
+import Certifications from "./components/sections/Certifications";
 import Contact from "./components/sections/Contact";
 import ParticlesBackground from "./components/ui/ParticlesBackground";
 import FloatingSocial from "./components/ui/FloatingSocial";
@@ -24,6 +27,9 @@ export default function App() {
           <Experience />
           <Skills />
           <Projects />
+          <Education />
+          <Publications />
+          <Certifications />
           <Contact />
         </main>
         <Footer />

@@ -20,7 +20,7 @@ export default function Hero() {
             </h1>
             
             <div className="flex items-center gap-2 text-xl font-medium text-gray-700">
-              <Code className="h-6 w-6 text-indigo-600" />
+              <Code className="h-6 w-6 flex-shrink-0 text-indigo-600" />
               <p>{portfolio.role}</p>
             </div>
             
@@ -34,9 +34,9 @@ export default function Hero() {
                 <div className="text-sm text-gray-500">Development</div>
               </div>
               <div className="rounded-xl bg-white/80 p-5 shadow-md border border-purple-100">
-                <div className="text-3xl font-bold text-purple-600">☁️</div>
-                <div className="mt-2 text-base font-semibold text-gray-700">Cloud & IoT</div>
-                <div className="text-sm text-gray-500">Solutions</div>
+                <div className="text-3xl font-bold text-purple-600">🤖</div>
+                <div className="mt-2 text-base font-semibold text-gray-700">AI & IoT</div>
+                <div className="text-sm text-gray-500">Engineering</div>
               </div>
             </div>
 
@@ -47,6 +47,14 @@ export default function Hero() {
               >
                 View Projects
                 <ExternalLink className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
+              </a>
+              <a
+                href={portfolio.links.resume}
+                download="Vithushana_Resume.pdf"
+                className="inline-flex items-center gap-2 rounded-lg border-2 border-indigo-600 bg-white/80 px-7 py-3.5 text-base font-semibold text-indigo-600 hover:bg-indigo-600 hover:text-white transition-all duration-200"
+              >
+                <FileText className="h-5 w-5" />
+                Download CV
               </a>
               <a
                 href={`mailto:${portfolio.links.email}`}
@@ -126,7 +134,7 @@ export default function Hero() {
                 >
                   <span className="flex items-center gap-2">
                     <FileText className="h-4 w-4" />
-                    Resume PDF
+                    Download CV
                   </span>
                   <ExternalLink className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>

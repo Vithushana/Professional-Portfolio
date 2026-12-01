@@ -9,6 +9,9 @@ const nav = [
   { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Education", href: "#education" },
+  { label: "Publications", href: "#publications" },
+  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -42,12 +45,12 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden gap-8 md:flex">
+          <nav className="hidden items-center gap-4 xl:flex">
             {nav.map((n) => (
               <a
                 key={n.href}
                 href={n.href}
-                className="text-base font-medium text-gray-700 hover:text-indigo-600 transition-colors relative group"
+                className="text-sm font-medium text-gray-700 hover:text-indigo-600 transition-colors relative group"
               >
                 {n.label}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
@@ -59,16 +62,18 @@ export default function Navbar() {
             <a
               href={portfolio.links.resume}
               download="Vithushana_Resume.pdf"
-              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 px-5 py-2.5 text-base font-semibold text-white shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200"
+              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 px-4 py-2.5 text-sm font-semibold text-white shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200"
             >
               <FileText className="h-5 w-5" />
-              <span className="hidden sm:inline">Resume</span>
+              <span className="hidden sm:inline">Download CV</span>
             </a>
 
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="md:hidden rounded-lg p-2 text-gray-700 hover:bg-indigo-50 transition-colors"
+              className="xl:hidden rounded-lg p-2 text-gray-700 hover:bg-indigo-50 transition-colors"
+              aria-label="Toggle navigation menu"
+              aria-expanded={isMenuOpen}
             >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -77,7 +82,7 @@ export default function Navbar() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-indigo-100">
+          <nav className="xl:hidden py-4 border-t border-indigo-100 max-h-[70vh] overflow-y-auto">
             {nav.map((n) => (
               <a
                 key={n.href}

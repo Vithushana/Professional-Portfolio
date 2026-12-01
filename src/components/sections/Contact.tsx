@@ -1,7 +1,7 @@
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import { portfolio } from "../data/portfolio";
-import { Mail, Phone, Github, Linkedin, Send, MessageCircle } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, Send, MessageCircle, MapPin } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -10,8 +10,7 @@ export default function Contact() {
         <SectionTitle title="Contact" subtitle="Let's connect and build something great" />
         
         <div className="max-w-4xl mx-auto">
-          {/* Contact Info Cards */}
-          <div className="grid md:grid-cols-2 gap-6 mb-8">
+          <div className="grid md:grid-cols-3 gap-6 mb-8">
             <a
               href={`mailto:${portfolio.links.email}`}
               className="group rounded-2xl border border-indigo-200 bg-white/80 p-7 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
@@ -22,7 +21,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-base font-semibold text-gray-600">Email</p>
-                  <p className="text-xl font-bold text-gray-900 group-hover:text-indigo-600 transition-colors">{portfolio.links.email}</p>
+                  <p className="text-lg font-bold text-gray-900 group-hover:text-indigo-600 transition-colors break-all">{portfolio.links.email}</p>
                 </div>
               </div>
             </a>
@@ -38,9 +37,20 @@ export default function Contact() {
                 </div>
               </div>
             </div>
+
+            <div className="rounded-2xl border border-pink-200 bg-white/80 p-7 shadow-lg">
+              <div className="flex items-center gap-4">
+                <div className="flex-shrink-0 rounded-full bg-gradient-to-br from-pink-500 to-red-500 p-4 text-white">
+                  <MapPin className="h-7 w-7" />
+                </div>
+                <div>
+                  <p className="text-base font-semibold text-gray-600">Location</p>
+                  <p className="text-xl font-bold text-gray-900">{portfolio.location}</p>
+                </div>
+              </div>
+            </div>
           </div>
 
-          {/* Main Contact Card */}
           <div className="rounded-2xl border border-indigo-200 bg-white/80 p-8 shadow-xl">
             <div className="text-center mb-8">
               <MessageCircle className="h-14 w-14 mx-auto mb-4 text-indigo-600" />
